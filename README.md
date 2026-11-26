@@ -4,11 +4,13 @@
 
 **In one line:** ContextSync is a background workflow tool that turns meetings into clear, shared decisions and action items, so teams stop holding the same alignment meeting twice.
 
+[Live prototype](https://consent-to-action.lovable.app) | [Case study PDF](Product-Discovery-Case-Study-ContextSync-AI.pdf)
+
 ---
 
 ## 1. The problem
 
-Recurring alignment meetings are rarely documented accurately. Decisions get forgotten, owners are unclear, and teams end up repeating the same conversation. A Senior Engineering Manager on Blind described forgetting Monday's decision by Thursday.
+Recurring alignment meetings are rarely documented accurately. Decisions get forgotten, owners are unclear, and teams end up repeating the same conversation. 
 
 ## 2. What I learned from users (survey, n=20)
 
@@ -80,14 +82,14 @@ RICE = (Reach x Impact x Confidence) / Effort. F1 wins by a wide margin: it reac
 
 **Follow-up rate: the share of meetings that trigger a follow-up message or meeting about something that was unclear.**
 
-Baseline from the survey: 35% of people need a follow-up "often" or "almost always". I chose this metric because the tool succeeds only if teams stop re-explaining the same decisions. Hours saved would be a weaker measure, since it depends on self-reporting.
+Proxy baseline: 35% of respondents need a follow-up "often" or "almost always". The pilot will measure the actual share of meetings.
 
 ## 8. Validation plan (Wizard-of-Oz pilot, proposed)
 
 *This pilot has not been run yet. It is the next step.*
 
 - **Setup:** I join 5 live team meetings (with consent) run by 5 product and engineering leads managing distributed teams. I take notes and send an AI-formatted draft summary to Slack within 10 minutes, to mimic the automation.
-- **Measure:** Follow-up rate in each week, how many people edit or correct the summary, and a 1-5 trust rating.
+- **Measure:** Measure the follow-up rate during the pilot.
 - **Success threshold:** At least 80% of testers (4 of 5) say the summary prevented a follow-up meeting, and 100% of action items are acknowledged by their owners within 24 hours.
 - **Questions it answers:** Do people trust the summaries? Do follow-ups actually fall? Do the negative or private details cause discomfort?
 
@@ -127,7 +129,7 @@ I built a clickable concept prototype of the Slack flow in Lovable, using simula
 ## 12. Next steps
 
 1. Run the Wizard-of-Oz pilot with 5 leads.
-2. Re-measure follow-up rate against the survey baseline.
+2. Measure the follow-up rate during the pilot.
 3. Interview 3 to 5 meeting-heavy managers to dig into the privacy concerns.
 
 ## Skills demonstrated
