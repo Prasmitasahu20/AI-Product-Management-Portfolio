@@ -89,7 +89,7 @@ Proxy baseline: 35% of respondents need a follow-up "often" or "almost always". 
 *This pilot has not been run yet. It is the next step.*
 
 - **Setup:** I join 5 live team meetings (with consent) run by 5 product and engineering leads managing distributed teams. I take notes and send an AI-formatted draft summary to Slack within 10 minutes, to mimic the automation.
-- **Measure:** Measure the follow-up rate during the pilot.
+- **Measure:** Share of meetings needing a follow-up, each week, how many people edit or correct the summary, and a 1-5 trust rating.
 - **Success threshold:** At least 80% of testers (4 of 5) say the summary prevented a follow-up meeting, and 100% of action items are acknowledged by their owners within 24 hours.
 - **Questions it answers:** Do people trust the summaries? Do follow-ups actually fall? Do the negative or private details cause discomfort?
 
